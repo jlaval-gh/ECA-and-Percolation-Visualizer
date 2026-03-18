@@ -1,0 +1,5 @@
+{
+  "name": "ECA and Percolation Visualizer",
+  "description": "Interactive visualization of percolation clusters in Elementary Cellular Automata with real-time Fisher exponent estimation.",
+  "requestFramePermissions": []
+}
